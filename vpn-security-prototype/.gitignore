@@ -1,0 +1,12 @@
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+telemetry.json
+telemetry.tmp
+.env
+.env.*
+*.key
+*.pem
+wg*.conf
